@@ -1,0 +1,8 @@
+OrdersRefundHistory
+
+order_id -> fk orders
+admin_id -> fk admins
+cashier_id -> fk cashiers
+refund_quantity
+refund_amount
+refund_source
